@@ -1,4 +1,3 @@
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a71873cb-9db8-4833-b45e-662e34dbf694" />Celonis Business Analyst Virtual Internship
 
 AICTE – EduSkills Virtual Internship Program | Supported by Celonis
 
