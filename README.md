@@ -1,24 +1,24 @@
-Celonis Business Analyst Virtual Internship
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a71873cb-9db8-4833-b45e-662e34dbf694" />Celonis Business Analyst Virtual Internship
 
 AICTE – EduSkills Virtual Internship Program | Supported by Celonis
 
 This repository contains my Internship Report, Internship Presentation, and Completion Certificate for the Celonis Business Analyst Virtual Internship under the AICTE–EduSkills Virtual Internship Program, completed during June – August 2026.
 
-👤 Student Details
+## 👤 Student Details
 
-Name: Prisha Gautam
-Roll Number: 25SCS1003004085
-Institute: IILM University, Greater Noida, U.P.
-Programme: B.Tech – Computer Science & Engineering
-Academic Session: 2025–2029
-Semester: 3rd Semester
-Section: 2CSE25
-Internship Domain: Celonis Business Analyst
-Duration: 8 Weeks (June 2026 – August 2026)
-Mode: Virtual Internship
-Email: prisha.25scs1003004085@iilm.edu
-GitHub: https://github.com/Prishaaa20
-
+| **Field** | **Details** |
+|---|---|
+| **Name** | Prisha Gautam |
+| **Roll Number** | 25SCS1003004085 |
+| **Institute** | IILM University, Greater Noida, U.P. |
+| **Programme** | B.Tech CSE, Batch 2025–2029 |
+| **Semester** | 3rd Semester |
+| **Section** | 2CSE25 |
+| **Internship Domain** | Celonis Business Analyst |
+| **Duration** | 8 Weeks (June 2026 – August 2026) |
+| **Mode** | Virtual Internship |
+| **Email** | [prisha.25scs1003004085@iilm.edu](mailto:prisha.25scs1003004085@iilm.edu) |
+| **GitHub** | [@Prishaaa20](https://github.com/Prishaaa20) |
 📌 About the Internship
 
 The Celonis Business Analyst Virtual Internship was designed to provide practical and conceptual exposure to Process Mining and data-driven Business Analysis.
