@@ -1,7 +1,12 @@
+# 📊 Celonis Business Analyst Virtual Internship
 
-AICTE – EduSkills Virtual Internship Program | Supported by Celonis
+**AICTE – EduSkills Virtual Internship Program | Supported by Celonis**
 
-This repository contains my Internship Report, Internship Presentation, and Completion Certificate for the Celonis Business Analyst Virtual Internship under the AICTE–EduSkills Virtual Internship Program, completed during June – August 2026.
+This repository contains my **Internship Report, Internship Presentation, and Completion Certificate** for the **Celonis Business Analyst Virtual Internship** under the AICTE–EduSkills Virtual Internship Program, completed during **June – August 2026**.
+
+The internship provided structured learning and practical exposure to **Process Mining, Business Analysis, KPI Analysis, Dynamic Analysis, Value Identification, Value Tracking, and Celonis Demo Delivery**.
+
+---
 
 ## 👤 Student Details
 
@@ -18,128 +23,238 @@ This repository contains my Internship Report, Internship Presentation, and Comp
 | **Mode** | Virtual Internship |
 | **Email** | [prisha.25scs1003004085@iilm.edu](mailto:prisha.25scs1003004085@iilm.edu) |
 | **GitHub** | [@Prishaaa20](https://github.com/Prishaaa20) |
-📌 About the Internship
 
-The Celonis Business Analyst Virtual Internship was designed to provide practical and conceptual exposure to Process Mining and data-driven Business Analysis.
+---
 
-The internship followed a structured week-wise learning pathway, beginning with the fundamentals of Process Mining and progressing toward process data analysis, KPI configuration, dynamic filtering, identification of value opportunities, value tracking, and effective Celonis demo delivery.
+## 📌 About the Internship
 
-The program introduced important Process Mining approaches such as Case-Centric Process Mining and Object-Centric Process Mining. Through this internship, I learned how business processes can be analyzed using process data, dashboards, process variants, KPIs, analysis sheets, and dynamic filters to identify opportunities for business improvement.
+The **Celonis Business Analyst Virtual Internship** was designed to provide practical and conceptual exposure to **Process Mining and data-driven Business Analysis**.
 
-🎯 Internship Objectives
+The internship followed a structured **8-week learning pathway**, beginning with the fundamentals of Process Mining and progressing toward process data analysis, KPI configuration, dynamic analysis, identification of value opportunities, value tracking, and effective Celonis demo delivery.
 
-• Understand the fundamentals of Process Mining
-• Learn Case-Centric and Object-Centric Process Mining
-• Explore the applications and importance of Process Mining
-• Navigate analytical dashboards and process variants
-• Analyze Key Performance Indicators (KPIs)
-• Build analysis sheets and configure KPIs
-• Apply dynamic analysis and filters
-• Identify business value opportunities
-• Understand value tracking and process improvement
-• Develop effective Celonis demo delivery skills
-• Understand the Celonis value-delivery framework
+The program introduced important Process Mining approaches, including:
 
-🗓️ Week-wise Curriculum
+- **Case-Centric Process Mining**
+- **Object-Centric Process Mining**
 
-Week 1 – Introduction to Process Mining
-Explored Process Mining along with Case-Centric and Object-Centric Mining.
+Through this internship, I learned how process data can be analyzed using **dashboards, process variants, KPIs, analysis sheets, and dynamic filters** to understand business processes and identify potential opportunities for improvement.
 
-Week 2 – Process Mining in Action
-Studied the importance, applications, and career opportunities associated with Process Mining.
+**Program:** AICTE – EduSkills Virtual Internship Program  
+**Internship Domain:** Celonis Business Analyst  
+**Supported By:** Celonis  
+**Duration:** 8 Weeks (June 2026 – August 2026)  
+**Mode:** Virtual Internship  
 
-Week 3 – Fundamental: Analyze Data
-Learned to navigate dashboards, explore process variants, and analyze KPIs.
+---
 
-Week 4 – Process Data Analysis & KPI Configuration
-Worked with analysis sheets and configured KPIs for compliance evaluation.
+## 🎯 Internship Objectives
 
-Week 5 – Dynamic Analysis & Filters
-Applied analytical insights and dynamic filters using a real-world case study.
+The major objectives of the internship were:
 
-Week 6 – Become a Rising Business Star
-Learned to identify value opportunities and understand potential business improvements.
+- Understand the fundamentals of **Process Mining**
+- Explore **Case-Centric and Object-Centric Mining**
+- Understand the importance and applications of Process Mining
+- Explore career opportunities associated with Process Mining
+- Navigate analytical dashboards
+- Understand and interpret different **process variants**
+- Analyze **Key Performance Indicators (KPIs)**
+- Build and work with **analysis sheets**
+- Configure KPIs for compliance evaluation
+- Apply **dynamic analysis and filters**
+- Apply analytical concepts using real-world case studies
+- Identify potential **value opportunities**
+- Understand how process insights can support business improvements
+- Learn the concept of **value tracking**
+- Develop skills for effective **Celonis demo delivery**
+- Understand the Celonis value-delivery framework
 
-Week 7 – Value Tracking and Demo Delivery
-Studied value tracking and effective Celonis demo delivery.
+---
 
-Week 8 – Celonis Demo Delivery & Advanced Strategies
-Focused on demo creation and the Celonis value-delivery framework.
+## 🗓️ Week-wise Curriculum
 
-Final – Credential Validation / Assessment
-Completed the final internship evaluation and credential validation.
+| **Week** | **Module** | **Learning Focus** |
+|---|---|---|
+| **Week 1** | Introduction to Process Mining | Exploring Process Mining and understanding Case-Centric & Object-Centric Mining |
+| **Week 2** | Process Mining in Action | Understanding the importance, applications, and career opportunities of Process Mining |
+| **Week 3** | Fundamental – Analyze Data | Navigating dashboards, exploring process variants, and analyzing KPIs |
+| **Week 4** | Process Data Analysis & KPI Configuration | Working with analysis sheets and configuring KPIs for compliance evaluation |
+| **Week 5** | Dynamic Analysis & Filters | Applying analytical insights using a real-world case study and dynamic filters |
+| **Week 6** | Become a Rising Business Star | Identifying value opportunities and understanding potential business improvements |
+| **Week 7** | Value Tracking and Demo Delivery | Understanding value tracking and delivering effective Celonis demonstrations |
+| **Week 8** | Celonis Demo Delivery & Advanced Strategies | Demo creation and understanding the value-delivery framework |
+| **Final** | Credential Validation / Assessment | Final Credential Validation and Internship Grade Point Assessment |
 
-🛠️ Technologies, Concepts & Tools
+---
 
-Celonis • Process Mining • Business Analysis • Case-Centric Mining • Object-Centric Mining • Process Variants • Dashboards • KPI Analysis • KPI Configuration • Analysis Sheets • Dynamic Filters • Compliance Evaluation • Value Identification • Value Tracking • Demo Delivery
+## 🛠️ Technologies, Concepts & Tools
 
-🔄 Process Mining Analysis Workflow
+The major concepts, tools, and analytical areas covered during the internship include:
 
-Understand Process → Explore Dashboards → Analyze Variants & KPIs → Apply Filters → Identify Value Opportunities → Track Value → Present Insights
+`Celonis` · `Process Mining` · `Business Analysis` · `Case-Centric Mining` · `Object-Centric Mining` · `Process Variants` · `Dashboards` · `KPI Analysis` · `KPI Configuration` · `Analysis Sheets` · `Dynamic Filters` · `Compliance Evaluation` · `Value Identification` · `Value Tracking` · `Demo Delivery`
 
-This structured workflow helped me understand how process-level observations can be converted into meaningful business insights and improvement opportunities.
+---
 
-💡 Key Learning Outcomes
+## 🔄 Process Mining Analysis Workflow
 
-Through this internship, I developed an understanding of Process Mining fundamentals, business process analysis, Case-Centric and Object-Centric Process Mining, dashboard navigation, process variant interpretation, KPI-based analysis, dynamic filtering, compliance evaluation, value identification, value tracking, and Celonis demo delivery.
+The overall analytical learning workflow followed during the internship can be summarized as:
 
-The internship strengthened my understanding of how data-driven process analysis can support business decision-making and continuous process improvement.
+### Understand Process → Explore Dashboards → Analyze Variants & KPIs → Apply Filters → Identify Value Opportunities → Track Value → Present Insights
 
-🏆 Certification & Credentials
+This structured approach helped connect **process-level observations with business-oriented analysis and value delivery**.
 
-Internship Title: Business Analyst Virtual Internship
-Specialization: Celonis Business Analyst
-Duration: June 2026 – August 2026
-Program: AICTE – EduSkills Virtual Internship Program
-Supported By: Celonis
-Institute: IILM University, Greater Noida
-Offer Letter Reference No.: C17Y2026M081504534
-Status: Successfully Completed
+---
 
-The official internship offer letter and completion certificate describe the internship duration as 8 weeks.
+## 💡 Key Learning Outcomes
 
-📁 Repository Contents
+After completing the internship, I developed an understanding of:
 
-Prisha_Gautam_Celonis_InternshipReport.pdf – Complete Internship Report
-PrishaGautam_Celonis_InternshipPresentation.pdf – Internship Presentation
-Business Analyst Virtual Internship.pdf – Internship Completion Certificate
-README.md – Repository Documentation
+- Process Mining fundamentals
+- Business applications of Process Mining
+- Case-Centric Process Mining
+- Object-Centric Process Mining
+- Dashboard navigation
+- Process data analysis
+- Process variant interpretation
+- KPI-based performance analysis
+- KPI configuration
+- Compliance-oriented evaluation
+- Dynamic analysis using filters
+- Analysis sheets and structured process investigation
+- Identification of business value opportunities
+- Value tracking
+- Business process improvement
+- Presentation of analytical findings
+- Celonis demo creation and delivery
 
-📈 Skills Developed
+The internship strengthened my understanding of how **data-driven process analysis can support business decision-making and continuous process improvement**.
 
-• Business Process Analysis
-• Process Mining
-• Business Analysis
-• Data Interpretation
-• KPI Analysis
-• Analytical Thinking
-• Process Improvement
-• Value Identification
-• Value Tracking
-• Problem Solving
-• Presentation Skills
-• Demo Delivery
+---
 
-🙏 Acknowledgement
+## 🏆 Certification & Credentials
 
-I would like to express my sincere gratitude to the AICTE – EduSkills Virtual Internship Program, EduSkills, and Celonis for providing me with this opportunity to gain valuable exposure to Process Mining and Business Analysis.
+| **Field** | **Details** |
+|---|---|
+| **Certificate Title** | Certificate of Virtual Internship – Business Analyst |
+| **Internship Domain** | Celonis Business Analyst |
+| **Duration** | 8 Weeks (June 2026 – August 2026) |
+| **Program** | AICTE – EduSkills Virtual Internship Program |
+| **Supported By** | Celonis |
+| **Institute** | IILM University, Greater Noida |
+| **Offer Letter Ref. No.** | `C17Y2026M081504534` |
+| **AICTE Student ID** | `STU69f357a511ce21777555365` |
+| **Certificate ID** | `42b69e1adbaa864720f7` |
+| **Status** | ✅ Successfully Completed |
 
-I am also thankful to the School of Computer Science and Engineering, IILM University, Greater Noida, for its continuous academic support and encouragement throughout the internship.
+> **Note:** The official Internship Offer Letter and Completion Certificate describe the structured internship duration as **8 weeks (June 2026 – August 2026)**.
 
-This internship provided me with a valuable learning experience and helped me understand how process data, KPIs, analytical techniques, and value-oriented analysis can be used to study and improve real-world business processes.
+---
 
-👩‍💻 Author
+## 📁 Repository Contents
 
-Prisha Gautam
-B.Tech – Computer Science & Engineering
-IILM University, Greater Noida, U.P.
-Session: 2025–2029
-Semester: 3rd Semester
-Section: 2CSE25
-Roll Number: 25SCS1003004085
-Email: prisha.25scs1003004085@iilm.edu
-GitHub: https://github.com/Prishaaa20
+| **File** | **Description** |
+|---|---|
+| `Prisha_Gautam_Celonis_InternshipReport.pdf` | 📄 Complete Celonis Business Analyst Internship Report |
+| `PrishaGautam_Celonis_InternshipPresentation.pdf` | 📊 Internship Presentation |
+| `Business Analyst Virtual Internship.pdf` | 🏆 Internship Completion Certificate |
+| `README.md` | 📖 Repository Documentation |
 
-Celonis Business Analyst Virtual Internship | AICTE – EduSkills | June–August 2026
+---
 
-This repository has been created for academic submission and documentation of the AICTE–EduSkills Virtual Internship Program.
+## 📄 Internship Report Structure
+
+The internship report contains the following sections:
+
+1. **Candidate's Declaration**
+2. **Acknowledgement**
+3. **Internship Completion Certificate**
+4. **Internship Offer Letter**
+5. **Project Description**
+   - Introduction
+   - Organization and Program Profile
+   - Problem Statement
+   - Project Objectives
+   - Scope of the Internship
+   - Technologies, Concepts and Tools Used
+   - Process Mining Analysis Workflow
+   - Week-wise Methodology
+   - Learning Outcomes
+   - Certificates and Supporting Documents
+6. **Bibliography / References**
+
+---
+
+## 📈 Skills Developed
+
+During this internship, I strengthened various analytical and professional skills:
+
+- 📊 Business Process Analysis
+- 🔍 Process Mining
+- 💼 Business Analysis
+- 📈 Data Interpretation
+- 🎯 KPI Analysis
+- 🧠 Analytical Thinking
+- 🔄 Process Improvement
+- 💡 Value Identification
+- 📉 Value Tracking
+- 🧩 Problem Solving
+- 🎤 Presentation Skills
+- 💻 Demo Delivery
+
+---
+
+## 📚 Internship Learning & Assessment
+
+The internship followed a structured learning and assessment approach consisting of:
+
+- Week-wise learning modules
+- Process Mining concepts
+- Business-oriented analytical learning
+- Dashboard and process variant analysis
+- KPI analysis and configuration
+- Dynamic analysis and filters
+- Value opportunity identification
+- Value tracking
+- Celonis demo delivery
+- Final Credential Validation
+- Internship Grade Point Assessment
+
+---
+
+## 🔗 Reference Links
+
+- [EduSkills Foundation](https://eduskillsfoundation.org/)
+- [AICTE National Internship Portal](https://internship.aicte-india.org/)
+- [Celonis Official Website](https://www.celonis.com/)
+- [Celonis Academy](https://academy.celonis.com/)
+- [Prisha Gautam – GitHub](https://github.com/Prishaaa20)
+
+---
+
+## 🙏 Acknowledgement
+
+I would like to express my sincere gratitude to the **AICTE – EduSkills Virtual Internship Program, EduSkills, and Celonis** for providing me with this opportunity to gain valuable exposure to **Process Mining and Business Analysis**.
+
+I am also thankful to the **School of Computer Science and Engineering, IILM University, Greater Noida**, for its continuous academic support and encouragement throughout the internship.
+
+This internship provided me with a valuable learning experience and helped me understand how **process data, KPIs, analytical techniques, and value-oriented analysis** can be used to study and improve real-world business processes.
+
+---
+
+## 👩‍💻 Author
+
+**Prisha Gautam**
+
+🎓 B.Tech – Computer Science & Engineering  
+🏫 IILM University, Greater Noida, U.P.  
+📚 Academic Session: **2025–2029**  
+📖 Semester: **3rd Semester**  
+🏷️ Section: **2CSE25**  
+🆔 Roll Number: **25SCS1003004085**  
+📧 Email: [prisha.25scs1003004085@iilm.edu](mailto:prisha.25scs1003004085@iilm.edu)  
+🔗 GitHub: [@Prishaaa20](https://github.com/Prishaaa20)
+
+---
+
+### ⭐ Celonis Business Analyst Virtual Internship
+
+**AICTE – EduSkills | Supported by Celonis | June – August 2026**
